@@ -1,0 +1,22 @@
+# Deep learning
+torch
+torchvision
+timm
+segmentation-models-pytorch
+
+# Data and augmentation
+numpy
+pandas
+opencv-python-headless
+albumentations
+scikit-learn
+
+# Visualization and utilities
+matplotlib
+tqdm
+
+# Demo
+streamlit
+
+# Dataset download
+kaggle
