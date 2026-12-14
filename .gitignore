@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Folders to ignore
+data/
+checkpoints/
+
+# Model weights and archives (in case they end up outside checkpoints/)
+*.pt
+*.pth
+*.zip
+
+# Kaggle credentials
+kaggle.json
