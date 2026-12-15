@@ -20,3 +20,4 @@ streamlit
 
 # Dataset download
 kaggle
+six  # missing dependency of kaggle CLI
