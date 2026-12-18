@@ -1,0 +1,29 @@
+=== Image counts ===
+Total images: 12568
+Clean images: 5902 (47.0%)
+Defective images: 6666 (53.0%)
+Class 1: 897 images (13.5% of defective)
+Class 2: 247 images (3.7% of defective)
+Class 3: 5150 images (77.3% of defective)
+Class 4: 801 images (12.0% of defective)
+Images with 0 classes: 5902
+Images with 1 classes: 6239
+Images with 2 classes: 425
+Images with 3 classes: 2
+
+=== Defect area per class (pixels) ===
+       count  min    50%   mean     max
+class                                  
+1        897  163   3326   4361   31303
+2        247  316   2944   3378   14023
+3       5150  115  11954  25496  368240
+4        801  491  25357  34374  192780
+Class 1: median area = 0.81% of the image
+Class 2: median area = 0.72% of the image
+Class 3: median area = 2.92% of the image
+Class 4: median area = 6.19% of the image
+
+=== Overlaps between classes ===
+Images with 2+ classes: 427
+Images where two classes share pixels: 0
+Total shared pixels: 0
